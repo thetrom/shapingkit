@@ -1,0 +1,10 @@
+# Shaping manifest. Keep every line as flat "key: value" so tools/shaping_check.py can read it.
+
+product:                       # working name of the product or idea
+author:                        # the person who decides; agents draft for them
+readers:                       # who the documents are for, for example "investors and heads of R&D"
+position:                      # optional: the author's position, for example "solo founder" or "team inside a large company"
+kit_source: https://github.com/thetrom/shapingkit
+kit_version: 0.1.0             # the kit release this folder was copied from (see CHANGELOG.md)
+kit_copied_on:                 # YYYY-MM-DD
+handoff_kit: https://github.com/thetrom/handoffkit   # where the outputs go next
