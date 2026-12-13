@@ -1,0 +1,7 @@
+# Who must review changes (GitHub CODEOWNERS).
+# In a product repository, replace the comment below with the author's GitHub user.
+#
+# /shaping/   @author
+#
+# In the kit repository:
+* @thetrom

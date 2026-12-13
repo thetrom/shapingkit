@@ -1,0 +1,1 @@
+Follow the rules in AGENTS.md at the root of this repository. In short: the author decides and agents draft, never set a document to `ready`, use only facts in `shaping/evidence.md` or facts you check in a current online source, keep research in its own session, and follow `shaping/style-guide.md` and `shaping/voice.md`.
